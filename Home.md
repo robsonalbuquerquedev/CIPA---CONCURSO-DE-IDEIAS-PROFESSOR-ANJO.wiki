@@ -13,5 +13,5 @@
 * Pagina da Votação e Pagina do Resultado
 
 <p align="center">
-<img height="200" src="https://i.imgur.com/tE7b4UZ.jpeg">
+<img height="320" src="https://i.imgur.com/tE7b4UZ.jpeg">
 </p>
