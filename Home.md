@@ -12,6 +12,21 @@
 * Pagina Para Selecionar a Categoria da Ideia e definir seu Projeto
 * Pagina da Votação e Pagina do Resultado
 
+# PAGINA DE CADASTRO
+
 <p align="center">
-<img height="320" src="https://i.imgur.com/tE7b4UZ.jpeg">
+<img height="720" src="https://i.imgur.com/tE7b4UZ.jpeg">
+</p>
+
+# PAGINA DE LOGIN
+
+<p align="center">
+<img height="720" src="https://i.imgur.com/dO4v6MF.jpg">
+</p>
+
+# PAGINA DE INSCREVER O PROJETO
+
+<p align="center">
+<img height="720" src="https://i.imgur.com/wQgl7U8.jpg
+">
 </p>
