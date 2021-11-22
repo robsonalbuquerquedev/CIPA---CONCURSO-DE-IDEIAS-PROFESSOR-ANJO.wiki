@@ -11,3 +11,7 @@
 * Pagina Inicial
 * Pagina Para Selecionar a Categoria da Ideia e definir seu Projeto
 * Pagina da Votação e Pagina do Resultado
+
+<p align="center">
+<img height="200" src="https://i.imgur.com/tE7b4UZ.jpeg">
+</p>
